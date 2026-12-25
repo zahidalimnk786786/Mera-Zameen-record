@@ -1,119 +1,64 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="پاکستان میں زمین، پٹوار اور لینڈ ریکارڈ کے طریقہ کار کی آسان اردو اور انگریزی رہنمائی۔">
-<title>میرا زمین ریکارڈ | Mera Zameen Record</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>میرا زمین ریکارڈ</title>
 <style>
-:root{--green:#126b4a;--dark:#12352b;--gold:#e7b75b;--bg:#f4f7f5;--ink:#20312b;--muted:#64736c;--white:#fff}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Nastaliq Urdu","Noto Sans Arabic",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
-a{color:var(--green)}.top{background:var(--dark);color:white;padding:9px 5%;font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header{background:white;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;box-shadow:0 2px 12px #0000000d;position:sticky;top:0;z-index:5}
-.brand{font-weight:800;font-size:23px;color:var(--dark)}.brand small{display:block;font-size:12px;color:var(--muted);font-weight:500}
-nav{display:flex;gap:16px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--ink);font-size:14px}
-button,.btn{border:0;border-radius:10px;background:var(--green);color:white;padding:10px 16px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
-.lang{background:#edf4f0;color:var(--dark);border:1px solid #d6e5dc}
-.hero{background:linear-gradient(120deg,#103c2d,#16845a);color:white;padding:65px 6%;text-align:center}
-.hero h1{font-size:clamp(28px,4vw,46px);margin:0 0 12px}.hero p{max-width:760px;margin:0 auto 22px;color:#e3f1e9}
-.wrap{max-width:1120px;margin:auto;padding:34px 20px}.section-title{text-align:center;color:var(--dark);margin:0 0 8px}.sub{text-align:center;color:var(--muted);margin:0 auto 25px;max-width:760px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.card{background:white;padding:20px;border-radius:16px;box-shadow:0 4px 18px #153e2b0b;border:1px solid #e7eee9}
-.card h3{margin:0 0 7px;color:var(--dark);font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
-.icon{font-size:26px;margin-bottom:6px}
-.notice{background:#fff8e8;border-right:4px solid var(--gold);padding:16px 18px;border-radius:10px;margin:22px 0}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-ul{padding-right:22px}html[dir="ltr"] ul{padding-left:22px;padding-right:0}
-footer{background:var(--dark);color:#dcebe3;padding:28px 6%;margin-top:25px}footer a{color:#fff}
-.small{font-size:13px;color:var(--muted)}.formrow{display:grid;gap:8px;margin:10px 0}input,textarea{width:100%;padding:12px;border:1px solid #d4e0d8;border-radius:9px;font:inherit}
-[hidden]{display:none!important}
-@media(max-width:720px){header{align-items:flex-start;flex-direction:column}nav{gap:10px}.hero{padding:45px 20px}}
+body{font-family:sans-serif;margin:0;background:#f4f6f4;color:#222}
+header{background:#176b3a;color:#fff;text-align:center;padding:28px 15px}
+header h1{margin:0;font-size:30px}
+header p{margin:8px 0 0}
+.wrap{max-width:800px;margin:auto;padding:18px}
+.card{background:#fff;border-radius:14px;padding:20px;margin:14px 0;box-shadow:0 2px 8px #0002;cursor:pointer}
+.card h2{margin:0;color:#176b3a}
+.card p{margin:8px 0 0;color:#555}
+.detail{display:none;background:#fff;border-radius:14px;padding:22px;box-shadow:0 2px 8px #0002;line-height:2}
+.detail h2{color:#176b3a;margin-top:0}
+button{background:#176b3a;color:#fff;border:0;border-radius:10px;padding:12px 22px;font-size:16px;cursor:pointer}
+footer{text-align:center;color:#666;padding:20px}
 </style>
 </head>
 <body>
-<div class="top"><span data-ur="عام شہری کے لیے زمین اور پٹوار کی آسان رہنمائی" data-en="Simple land and revenue guidance for everyone">عام شہری کے لیے زمین اور پٹوار کی آسان رہنمائی</span><span>Pakistan • Punjab</span></div>
 <header>
- <div class="brand">🌾 <span data-ur="میرا زمین ریکارڈ" data-en="Mera Zameen Record">میرا زمین ریکارڈ</span><small>Land & Revenue Guide</small></div>
- <nav>
-  <a href="#services" data-ur="سہولیات" data-en="Services">سہولیات</a>
-  <a href="#guides" data-ur="رہنمائی" data-en="Guides">رہنمائی</a>
-  <a href="#applications" data-ur="درخواستیں" data-en="Applications">درخواستیں</a>
-  <a href="#official" data-ur="سرکاری لنکس" data-en="Official links">سرکاری لنکس</a>
-  <a href="#contact" data-ur="رابطہ" data-en="Contact">رابطہ</a>
- </nav>
- <button class="lang" id="languageBtn" type="button">English</button>
+<h1>میرا زمین ریکارڈ</h1>
+<p>پنجاب میں زمین کے ریکارڈ کی رہنمائی</p>
 </header>
-<main>
-<section class="hero">
- <h1 data-ur="زمین کے معاملات، اب آسان زبان میں" data-en="Land matters, explained simply">زمین کے معاملات، اب آسان زبان میں</h1>
- <p data-ur="فرد، انتقال، رجسٹری، جمع بندی، گرداوری اور پٹوار کے طریقۂ کار کو سمجھنے کے لیے ایک آسان معلوماتی پلیٹ فارم۔" data-en="A simple information hub to understand fard, mutation, registration, jamabandi, girdawari and land-revenue procedures.">فرد، انتقال، رجسٹری، جمع بندی، گرداوری اور پٹوار کے طریقۂ کار کو سمجھنے کے لیے ایک آسان معلوماتی پلیٹ فارم۔</p>
- <a class="btn" href="#services" data-ur="رہنمائی دیکھیں" data-en="Explore guidance">رہنمائی دیکھیں</a>
-</section>
 
-<section class="wrap" id="services">
- <h2 class="section-title" data-ur="ہماری بنیادی سہولیات" data-en="Our main topics">ہماری بنیادی سہولیات</h2>
- <p class="sub" data-ur="کسی موضوع پر کلک کریں اور بنیادی معلومات پڑھیں۔ سرکاری کارروائی ہمیشہ متعلقہ دفتر یا سرکاری پورٹل سے مکمل کریں۔" data-en="Choose a topic to read basic information. Complete official transactions only through the relevant office or government portal.">کسی موضوع پر کلک کریں اور بنیادی معلومات پڑھیں۔ سرکاری کارروائی ہمیشہ متعلقہ دفتر یا سرکاری پورٹل سے مکمل کریں۔</p>
- <div class="grid" id="topicGrid"></div>
-</section>
+<div class="wrap" id="home">
+<div class="card" onclick="openDetail('fard')"><h2>📄 فرد</h2><p>فرد حاصل کرنے کا طریقہ اور درکار معلومات</p></div>
+<div class="card" onclick="openDetail('intiqal')"><h2>🔄 انتقال</h2><p>زمین کا انتقال کروانے کی رہنمائی</p></div>
+<div class="card" onclick="openDetail('registry')"><h2>📝 رجسٹری</h2><p>رجسٹری کے مراحل اور ضروری دستاویزات</p></div>
+<div class="card" onclick="openDetail('wirasat')"><h2>👨‍👩‍👧 وراثت</h2><p>وراثتی انتقال کی معلومات</p></div>
+<div class="card" onclick="openDetail('khata')"><h2>📚 کھاتہ / کھیوٹ</h2><p>کھاتہ نمبر اور کھیوٹ سمجھنے کی رہنمائی</p></div>
+</div>
 
-<section class="wrap" id="guides">
- <h2 class="section-title" data-ur="اہم رہنمائی" data-en="Helpful guides">اہم رہنمائی</h2>
- <div class="two">
-  <article class="card"><h3 data-ur="فردِ ملکیت کیا ہے؟" data-en="What is a Fard?">فردِ ملکیت کیا ہے؟</h3>
-   <p data-ur="فرد زمین کے ریکارڈ سے حاصل ہونے والی ایسی نقل ہے جس میں متعلقہ زمین اور درج شدہ ملکیت کی تفصیل ہوتی ہے۔ فرد کی نوعیت، مقصد اور تازہ حیثیت متعلقہ لینڈ ریکارڈ مرکز سے ضرور معلوم کریں۔" data-en="A fard is an extract from land records showing recorded details about a parcel and its ownership. Confirm the type, purpose and current status with the relevant land-record centre.">فرد زمین کے ریکارڈ سے حاصل ہونے والی ایسی نقل ہے جس میں متعلقہ زمین اور درج شدہ ملکیت کی تفصیل ہوتی ہے۔ فرد کی نوعیت، مقصد اور تازہ حیثیت متعلقہ لینڈ ریکارڈ مرکز سے ضرور معلوم کریں۔</p></article>
-  <article class="card"><h3 data-ur="انتقال کیا ہوتا ہے؟" data-en="What is Mutation?">انتقال کیا ہوتا ہے؟</h3>
-   <p data-ur="انتقال زمین کے ریکارڈ میں ملکیت یا حق کی تبدیلی درج کرنے کا عمل ہے، مثلاً خرید و فروخت یا وراثت۔ انتقال کی منظوری اور قانونی اثرات متعلقہ ریکارڈ اور مجاز اتھارٹی سے تصدیق طلب ہیں۔" data-en="Mutation records a change in ownership or rights, such as through sale or inheritance. Approval and legal effect must be verified with the competent authority and underlying records.">انتقال زمین کے ریکارڈ میں ملکیت یا حق کی تبدیلی درج کرنے کا عمل ہے، مثلاً خرید و فروخت یا وراثت۔ انتقال کی منظوری اور قانونی اثرات متعلقہ ریکارڈ اور مجاز اتھارٹی سے تصدیق طلب ہیں۔</p></article>
-  <article class="card"><h3 data-ur="وراثتی انتقال" data-en="Inheritance mutation">وراثتی انتقال</h3>
-   <p data-ur="وراثتی انتقال کے لیے عموماً فوتگی کا ثبوت، ورثاء کی شناخت اور وراثت سے متعلق مطلوبہ دستاویزات درکار ہو سکتی ہیں۔ درست فہرست ضلع اور کیس کے مطابق متعلقہ دفتر سے حاصل کریں۔" data-en="Inheritance mutation may require proof of death, heirs’ identification and other succession documents. Obtain the exact checklist for your district and case from the relevant office.">وراثتی انتقال کے لیے عموماً فوتگی کا ثبوت، ورثاء کی شناخت اور وراثت سے متعلق مطلوبہ دستاویزات درکار ہو سکتی ہیں۔ درست فہرست ضلع اور کیس کے مطابق متعلقہ دفتر سے حاصل کریں۔</p></article>
-  <article class="card"><h3 data-ur="خسرہ، کھیوٹ اور کھتونی" data-en="Khasra, Khewat and Khatauni">خسرہ، کھیوٹ اور کھتونی</h3>
-   <p data-ur="یہ زمین کے ریکارڈ میں استعمال ہونے والی الگ الگ اصطلاحات ہیں۔ ان کے نمبر اور اندراجات کی تشریح مقامی ریکارڈ اور متعلقہ موضع کے تناظر میں کی جاتی ہے۔" data-en="These are distinct terms used in land records. Their numbers and entries should be interpreted in the context of the relevant village and record.">یہ زمین کے ریکارڈ میں استعمال ہونے والی الگ الگ اصطلاحات ہیں۔ ان کے نمبر اور اندراجات کی تشریح مقامی ریکارڈ اور متعلقہ موضع کے تناظر میں کی جاتی ہے۔</p></article>
- </div>
- <div class="notice"><strong data-ur="اہم وضاحت:" data-en="Important:">اہم وضاحت:</strong>
- <span data-ur="یہ ویب سائٹ صرف عمومی معلومات اور تعلیمی رہنمائی کے لیے ہے۔ یہ سرکاری ویب سائٹ نہیں، قانونی مشورے کا متبادل نہیں، اور یہاں سے فرد یا انتقال جاری نہیں ہوتا۔ قوانین اور فیس بدل سکتی ہیں؛ ادائیگی یا کارروائی سے پہلے سرکاری ذریعے سے تصدیق کریں۔" data-en="This website provides general information only. It is not a government website or a substitute for legal advice, and it does not issue fards or mutations. Laws and fees may change; verify with official sources before acting or paying.">یہ ویب سائٹ صرف عمومی معلومات اور تعلیمی رہنمائی کے لیے ہے۔ یہ سرکاری ویب سائٹ نہیں، قانونی مشورے کا متبادل نہیں، اور یہاں سے فرد یا انتقال جاری نہیں ہوتا۔ قوانین اور فیس بدل سکتی ہیں؛ ادائیگی یا کارروائی سے پہلے سرکاری ذریعے سے تصدیق کریں۔</span></div>
-</section>
+<div class="wrap">
+<div class="detail" id="fard"><h2>📄 فرد</h2><p>فرد زمین کے ریکارڈ کی نقل ہوتی ہے۔ اس میں مالک کا نام، کھاتہ نمبر، خسرہ نمبر اور رقبہ درج ہوتا ہے۔</p><p><b>کہاں سے ملے گی:</b> اراضی ریکارڈ سنٹر یا پنجاب لینڈ ریکارڈز اتھارٹی کے دفتر سے۔</p><p><b>ساتھ لے جائیں:</b> اصل شناختی کارڈ اور کھاتہ یا خسرہ نمبر، اگر معلوم ہو۔</p><button onclick="goHome()">واپس جائیں</button></div>
 
-<section class="wrap" id="applications">
- <h2 class="section-title" data-ur="درخواستوں کے نمونے" data-en="Application templates">درخواستوں کے نمونے</h2>
- <p class="sub" data-ur="یہ صرف ابتدائی نمونے ہیں۔ جمع کروانے سے پہلے حقائق، متعلقہ دفتر اور قانونی تقاضے چیک کریں۔" data-en="These are starter templates only. Check facts, the competent office and legal requirements before submission.">یہ صرف ابتدائی نمونے ہیں۔ جمع کروانے سے پہلے حقائق، متعلقہ دفتر اور قانونی تقاضے چیک کریں۔</p>
- <div class="grid">
-  <div class="card"><h3 data-ur="ریکارڈ کی نقل کے لیے درخواست" data-en="Request for a record copy">ریکارڈ کی نقل کے لیے درخواست</h3><p data-ur="متعلقہ اراضی ریکارڈ مرکز کے نام درخواست تیار کرنے کا بنیادی خاکہ۔" data-en="A basic outline for requesting a copy from the relevant land-record centre.">متعلقہ اراضی ریکارڈ مرکز کے نام درخواست تیار کرنے کا بنیادی خاکہ۔</p></div>
-  <div class="card"><h3 data-ur="درستگیِ ریکارڈ کی درخواست" data-en="Record correction request">درستگیِ ریکارڈ کی درخواست</h3><p data-ur="غلط اندراج کی نشاندہی اور ثبوت منسلک کرنے کا خاکہ؛ منظوری مجاز اتھارٹی کے اختیار میں ہے۔" data-en="An outline to identify an incorrect entry and attach evidence; approval rests with the competent authority.">غلط اندراج کی نشاندہی اور ثبوت منسلک کرنے کا خاکہ؛ منظوری مجاز اتھارٹی کے اختیار میں ہے۔</p></div>
-  <div class="card"><h3 data-ur="وراثتی انتقال کی رہنمائی" data-en="Inheritance mutation guide">وراثتی انتقال کی رہنمائی</h3><p data-ur="ورثاء اور دستاویزات کی ابتدائی چیک لسٹ۔ مکمل تقاضے سرکاری دفتر سے معلوم کریں۔" data-en="An initial checklist of heirs and documents. Confirm complete requirements with the official office.">ورثاء اور دستاویزات کی ابتدائی چیک لسٹ۔ مکمل تقاضے سرکاری دفتر سے معلوم کریں۔</p></div>
- </div>
-</section>
+<div class="detail" id="intiqal"><h2>🔄 انتقال</h2><p>زمین بیچنے یا خریدنے کے بعد مالک کا نام ریکارڈ میں بدلنے کو انتقال کہتے ہیں۔</p><p><b>ضروری دستاویزات:</b> شناختی کارڈ، فرد، رجسٹری یا بیان اور گواہان۔</p><p><b>کہاں ہوگا:</b> متعلقہ اراضی ریکارڈ سنٹر یا پٹواری کے دفتر سے رہنمائی لیں۔</p><button onclick="goHome()">واپس جائیں</button></div>
 
-<section class="wrap" id="official">
- <h2 class="section-title" data-ur="سرکاری معلومات کے لنکس" data-en="Official information links">سرکاری معلومات کے لنکس</h2>
- <div class="grid">
-  <div class="card"><h3>Punjab Land Records Authority (PLRA)</h3><p data-ur="پنجاب میں لینڈ ریکارڈ سے متعلق سرکاری معلومات اور خدمات۔" data-en="Official land-record information and services for Punjab.">پنجاب میں لینڈ ریکارڈ سے متعلق سرکاری معلومات اور خدمات۔</p><a href="https://punjab-zameen.gov.pk/" target="_blank" rel="noopener">punjab-zameen.gov.pk ↗</a></div>
-  <div class="card"><h3>Punjab Government</h3><p data-ur="پنجاب حکومت کا سرکاری پورٹل۔" data-en="Official portal of the Government of Punjab.">پنجاب حکومت کا سرکاری پورٹل۔</p><a href="https://punjab.gov.pk/" target="_blank" rel="noopener">punjab.gov.pk ↗</a></div>
- </div>
-</section>
+<div class="detail" id="registry"><h2>📝 رجسٹری</h2><p>رجسٹری زمین کی خرید و فروخت کا قانونی اندراج ہے جو سب رجسٹرار کے دفتر میں ہوتا ہے۔</p><p><b>ضروری دستاویزات:</b> خریدار اور فروخت کنندہ کے شناختی کارڈ، فرد، گواہان اور اسٹامپ پیپر۔</p><p>رجسٹری سے پہلے فرد ضرور چیک کریں کہ زمین فروخت کنندہ کے نام ہے یا نہیں۔</p><button onclick="goHome()">واپس جائیں</button></div>
 
-<section class="wrap" id="contact">
- <h2 class="section-title" data-ur="رابطہ" data-en="Contact">رابطہ</h2>
- <div class="card">
-  <p data-ur="اس ابتدائی مفت ورژن میں رابطہ فارم فعال نہیں۔ اپنی ویب سائٹ شائع کرنے کے بعد یہاں اپنا کاروباری ای میل یا WhatsApp بزنس نمبر شامل کریں۔" data-en="The contact form is not active in this free starter version. After publishing, add your business email or WhatsApp Business number here.">اس ابتدائی مفت ورژن میں رابطہ فارم فعال نہیں۔ اپنی ویب سائٹ شائع کرنے کے بعد یہاں اپنا کاروباری ای میل یا WhatsApp بزنس نمبر شامل کریں۔</p>
-  <p class="small" data-ur="عوام سے شناختی کارڈ نمبر، پاس ورڈ یا غیر ضروری ذاتی/زمین کی دستاویزات اس ویب سائٹ پر جمع نہ کروائیں۔" data-en="Do not collect CNIC numbers, passwords or unnecessary personal/land documents from visitors on this website.">عوام سے شناختی کارڈ نمبر، پاس ورڈ یا غیر ضروری ذاتی/زمین کی دستاویزات اس ویب سائٹ پر جمع نہ کروائیں۔</p>
- </div>
-</section>
-</main>
-<footer><strong data-ur="میرا زمین ریکارڈ" data-en="Mera Zameen Record">میرا زمین ریکارڈ</strong><p data-ur="عام شہری کے لیے آسان، ذمہ دارانہ اور دو لسانی رہنمائی۔" data-en="Accessible, responsible bilingual guidance for the public.">عام شہری کے لیے آسان، ذمہ دارانہ اور دو لسانی رہنمائی۔</p><span class="small" style="color:#c4d8cd">© 2026 Mera Zameen Record • Informational website, not a government portal.</span></footer>
+<div class="detail" id="wirasat"><h2>👨‍👩‍👧 وراثت</h2><p>مالک کی وفات کے بعد زمین وارثوں کے نام منتقل کرنے کو وراثتی انتقال کہتے ہیں۔</p><p><b>ضروری دستاویزات:</b> وفات سرٹیفکیٹ، تمام وارثوں کے شناختی کارڈ اور خاندانی رجسٹریشن سرٹیفکیٹ۔</p><button onclick="goHome()">واپس جائیں</button></div>
+
+<div class="detail" id="khata"><h2>📚 کھاتہ / کھیوٹ</h2><p><b>کھاتہ نمبر:</b> مالک کے ریکارڈ کا نمبر ہوتا ہے۔</p><p><b>کھیوٹ نمبر:</b> زمین کے بڑے حصے کا نمبر ہوتا ہے جس میں کئی مالکان ہو سکتے ہیں۔</p><p><b>خسرہ نمبر:</b> زمین کے مخصوص ٹکڑے کا نمبر ہوتا ہے۔</p><button onclick="goHome()">واپس جائیں</button></div>
+</div>
+
+<footer>یہ معلومات صرف رہنمائی کے لیے ہیں۔ حتمی تصدیق متعلقہ دفتر سے کریں۔</footer>
+
 <script>
-const topics=[
- ["📄","فردِ ملکیت","Fard of ownership","فرد حاصل کرنے کا عمومی طریقہ، مقصد اور احتیاطیں۔","General steps, purpose and precautions for obtaining a fard."],
- ["🔁","انتقال","Mutation","خرید و فروخت، ہبہ اور دیگر بنیادوں پر انتقال کی بنیادی معلومات۔","Basics of mutation through sale, gift and other grounds."],
- ["🖋️","رجسٹری","Property registration","رجسٹری کے عمل اور متعلقہ دفتر کے بارے میں بنیادی رہنمائی۔","Basic guidance on registration and the relevant office."],
- ["📚","جمع بندی","Jamabandi","ریکارڈِ حقوق اور اس میں درج معلومات کو سمجھنے کی رہنمائی۔","Understanding the record of rights and its entries."],
- ["🌱","گرداوری","Girdawari","فصل اور کاشت کے اندراج سے متعلق عمومی معلومات۔","General information about crop and cultivation entries."],
- ["🧭","خسرہ نمبر","Khasra number","زمین کے مخصوص قطعے کی شناخت میں خسرہ نمبر کا کردار۔","How a khasra number identifies a particular land parcel."],
- ["👥","کھیوٹ اور کھتونی","Khewat and Khatauni","ملکیت اور کاشت کے ریکارڈ کی اصطلاحات کی وضاحت۔","Explanation of ownership and cultivation record terms."],
- ["🏡","زمین کی تقسیم","Land partition","مشترکہ زمین کی تقسیم کے عمومی مراحل اور احتیاطیں۔","General steps and precautions for partition of joint land."],
- ["🧾","وراثتی انتقال","Inheritance mutation","وراثت کی بنیاد پر ریکارڈ تبدیل کروانے کی رہنمائی۔","Guidance on changing records based on inheritance."]
-];
-const grid=document.getElementById('topicGrid');
-function render(lang){grid.innerHTML='';topics.forEach(t=>{let d=document.createElement('article');d.className='card';d.innerHTML=`<div class="icon">${t[0]}</div><h3>${lang==='ur'?t[1]:t[2]}</h3><p>${lang==='ur'?t[3]:t[4]}</p>`;grid.appendChild(d)});}
-let lang='ur';render(lang);
-document.getElementById('languageBtn').addEventListener('click',()=>{lang=lang==='ur'?'en':'ur';document.documentElement.lang=lang;document.documentElement.dir=lang==='ur'?'rtl':'ltr';document.querySelectorAll('[data-ur]').forEach(el=>el.textContent=el.dataset[lang]);document.getElementById('languageBtn').textContent=lang==='ur'?'English':'اردو';render(lang);});
+function openDetail(id){
+document.getElementById('home').style.display='none';
+document.querySelectorAll('.detail').forEach(function(d){d.style.display='none'});
+document.getElementById(id).style.display='block';
+window.scrollTo(0,0);
+}
+function goHome(){
+document.querySelectorAll('.detail').forEach(function(d){d.style.display='none'});
+document.getElementById('home').style.display='block';
+window.scrollTo(0,0);
+}
 </script>
-</body></html>
+</body>
+</html>
