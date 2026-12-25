@@ -16,7 +16,7 @@ header p{margin:8px 0 0}
 .detail{display:none;background:#fff;border-radius:14px;padding:22px;box-shadow:0 2px 8px #0002;line-height:2}
 .detail h2{color:#176b3a;margin-top:0}
 button{background:#176b3a;color:#fff;border:0;border-radius:10px;padding:12px 22px;font-size:16px;cursor:pointer}
-footer{text-align:center;color:#666;padding:20px}
+footer{text-align:center;color:#666;padding:20px 20px 90px}
 </style>
 </head>
 <body>
@@ -24,7 +24,6 @@ footer{text-align:center;color:#666;padding:20px}
 <h1>میرا زمین ریکارڈ</h1>
 <p>پنجاب میں زمین کے ریکارڈ کی رہنمائی</p>
 </header>
-
 <div class="wrap" id="home">
 <div class="card" onclick="openDetail('fard')"><h2>📄 فرد</h2><p>فرد حاصل کرنے کا طریقہ اور درکار معلومات</p></div>
 <div class="card" onclick="openDetail('intiqal')"><h2>🔄 انتقال</h2><p>زمین کا انتقال کروانے کی رہنمائی</p></div>
@@ -32,33 +31,18 @@ footer{text-align:center;color:#666;padding:20px}
 <div class="card" onclick="openDetail('wirasat')"><h2>👨‍👩‍👧 وراثت</h2><p>وراثتی انتقال کی معلومات</p></div>
 <div class="card" onclick="openDetail('khata')"><h2>📚 کھاتہ / کھیوٹ</h2><p>کھاتہ نمبر اور کھیوٹ سمجھنے کی رہنمائی</p></div>
 </div>
-
 <div class="wrap">
 <div class="detail" id="fard"><h2>📄 فرد</h2><p>فرد زمین کے ریکارڈ کی نقل ہوتی ہے۔ اس میں مالک کا نام، کھاتہ نمبر، خسرہ نمبر اور رقبہ درج ہوتا ہے۔</p><p><b>کہاں سے ملے گی:</b> اراضی ریکارڈ سنٹر یا پنجاب لینڈ ریکارڈز اتھارٹی کے دفتر سے۔</p><p><b>ساتھ لے جائیں:</b> اصل شناختی کارڈ اور کھاتہ یا خسرہ نمبر، اگر معلوم ہو۔</p><button onclick="goHome()">واپس جائیں</button></div>
-
 <div class="detail" id="intiqal"><h2>🔄 انتقال</h2><p>زمین بیچنے یا خریدنے کے بعد مالک کا نام ریکارڈ میں بدلنے کو انتقال کہتے ہیں۔</p><p><b>ضروری دستاویزات:</b> شناختی کارڈ، فرد، رجسٹری یا بیان اور گواہان۔</p><p><b>کہاں ہوگا:</b> متعلقہ اراضی ریکارڈ سنٹر یا پٹواری کے دفتر سے رہنمائی لیں۔</p><button onclick="goHome()">واپس جائیں</button></div>
-
 <div class="detail" id="registry"><h2>📝 رجسٹری</h2><p>رجسٹری زمین کی خرید و فروخت کا قانونی اندراج ہے جو سب رجسٹرار کے دفتر میں ہوتا ہے۔</p><p><b>ضروری دستاویزات:</b> خریدار اور فروخت کنندہ کے شناختی کارڈ، فرد، گواہان اور اسٹامپ پیپر۔</p><p>رجسٹری سے پہلے فرد ضرور چیک کریں کہ زمین فروخت کنندہ کے نام ہے یا نہیں۔</p><button onclick="goHome()">واپس جائیں</button></div>
-
 <div class="detail" id="wirasat"><h2>👨‍👩‍👧 وراثت</h2><p>مالک کی وفات کے بعد زمین وارثوں کے نام منتقل کرنے کو وراثتی انتقال کہتے ہیں۔</p><p><b>ضروری دستاویزات:</b> وفات سرٹیفکیٹ، تمام وارثوں کے شناختی کارڈ اور خاندانی رجسٹریشن سرٹیفکیٹ۔</p><button onclick="goHome()">واپس جائیں</button></div>
-
 <div class="detail" id="khata"><h2>📚 کھاتہ / کھیوٹ</h2><p><b>کھاتہ نمبر:</b> مالک کے ریکارڈ کا نمبر ہوتا ہے۔</p><p><b>کھیوٹ نمبر:</b> زمین کے بڑے حصے کا نمبر ہوتا ہے جس میں کئی مالکان ہو سکتے ہیں۔</p><p><b>خسرہ نمبر:</b> زمین کے مخصوص ٹکڑے کا نمبر ہوتا ہے۔</p><button onclick="goHome()">واپس جائیں</button></div>
 </div>
-
-<footer>یہ معلومات صرف رہنمائی کے لیے ہیں۔ حتمی تصدیق متعلقہ دفتر سے کریں۔</footer>
-
+<footer>یہ معلومات صرف رہنمائی کے لیے ہیں، یہ سرکاری ویب سائٹ نہیں ہے۔ حتمی تصدیق متعلقہ دفتر سے کریں۔</footer>
+<a href="https://wa.me/923338902971" target="_blank" style="position:fixed;bottom:20px;left:20px;background:#25D366;color:#fff;padding:14px 20px;border-radius:50px;text-decoration:none;font-size:17px;box-shadow:0 3px 10px #0004;z-index:999">💬 WhatsApp پر پوچھیں</a>
 <script>
-function openDetail(id){
-document.getElementById('home').style.display='none';
-document.querySelectorAll('.detail').forEach(function(d){d.style.display='none'});
-document.getElementById(id).style.display='block';
-window.scrollTo(0,0);
-}
-function goHome(){
-document.querySelectorAll('.detail').forEach(function(d){d.style.display='none'});
-document.getElementById('home').style.display='block';
-window.scrollTo(0,0);
-}
+function openDetail(id){document.getElementById('home').style.display='none';document.querySelectorAll('.detail').forEach(function(d){d.style.display='none'});document.getElementById(id).style.display='block';window.scrollTo(0,0)}
+function goHome(){document.querySelectorAll('.detail').forEach(function(d){d.style.display='none'});document.getElementById('home').style.display='block';window.scrollTo(0,0)}
 </script>
-<https://wa.me/923338902971?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%DB%8C%DA%A9%D9%85%D8%8C%20%D9%85%D8%AC%DA%BE%DB%92%20%D8%B2%D9%85%DB%8C%D9%86%20%DA%A9%DB%92%20%D8%B1%DB%8C%DA%A9%D8%A7%D8%B1%DA%88%20%DA%A9%DB%92%20%D8%A8%D8%A7%D8%B1%DB%92%20%D9%85%DB%8C%BA%20%D8%B1%DB%81%D9%86%D9%85%D8%A7%D8%A6%DB%8C%20%DA%86%D8%A7%DB%81%DB%8C%DB%92>
+</body>
 </html>
